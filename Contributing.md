@@ -58,7 +58,7 @@ node scripts/validate-perchance-export.js /absolute/path/to/export.json
 python -m unittest tests/test-validate-perchance-export.py
 ```
 
-Both must pass. See [Validation and Testing]() for details.
+Both must pass. See [Validation and Testing](https://github.com/ItsChrisOfficial/perchance-bot-workshop/wiki/Validation-and-Testing) for details.
 
 ## PR Checklist
 
