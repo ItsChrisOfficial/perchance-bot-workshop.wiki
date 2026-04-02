@@ -208,4 +208,4 @@ Every export must pass before it is considered finished:
 - [ ] `customCode` is a string containing valid JavaScript
 - [ ] Output is a finished export file (not commentary or snippets)
 
-See [Validation and Testing]() for how to automate these checks.
+See [Validation and Testing](https://github.com/ItsChrisOfficial/perchance-bot-workshop/wiki/Validation-and-Testing) for how to automate these checks.
