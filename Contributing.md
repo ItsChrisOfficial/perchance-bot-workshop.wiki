@@ -6,9 +6,9 @@ This guide covers the contribution workflow for both human contributors and auto
 
 Read these documents in order:
 
-1. [`README.md`](../README.md) — repo workflow overview
-2. [`PROJECT_RULES.md`](../PROJECT_RULES.md) — placement constraints
-3. [`docs/PERCHANCE_IMPORT_VERIFICATION.md`](../docs/PERCHANCE_IMPORT_VERIFICATION.md) — **mandatory** when touching export JSON or `customCode`
+1. [`README.md`](https://github.com/ItsChrisOfficial/perchance-bot-workshop/blob/main/README.md) — repo workflow overview
+2. [`PROJECT_RULES.md`](https://github.com/ItsChrisOfficial/perchance-bot-workshop/blob/main/PROJECT_RULES.md) — placement constraints
+3. [`docs/PERCHANCE_IMPORT_VERIFICATION.md`](https://github.com/ItsChrisOfficial/perchance-bot-workshop/blob/main/docs/PERCHANCE_IMPORT_VERIFICATION.md) — **mandatory** when touching export JSON or `customCode`
 
 ## Contribution Workflow
 
@@ -58,7 +58,7 @@ node scripts/validate-perchance-export.js /absolute/path/to/export.json
 python -m unittest tests/test-validate-perchance-export.py
 ```
 
-Both must pass. See [Validation and Testing](Validation-and-Testing.md) for details.
+Both must pass. See [Validation and Testing]() for details.
 
 ## PR Checklist
 
