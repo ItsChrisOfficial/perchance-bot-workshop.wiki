@@ -14,14 +14,14 @@ Produce bot exports that are:
 
 | Page | Description |
 |---|---|
-| [Getting Started](Getting-Started.md) | First-time setup, prerequisites, and onboarding |
-| [Repository Structure](Repository-Structure.md) | Directory map and workspace descriptions |
-| [Bot Lifecycle](Bot-Lifecycle.md) | Templates → in-progress → completed workflow |
-| [Perchance Export Format](Perchance-Export-Format.md) | Export envelope, canonical tables, and data contracts |
-| [Custom Code Guide](Custom-Code-Guide.md) | Writing and serializing `customCode` safely |
-| [Validation and Testing](Validation-and-Testing.md) | Validator scripts, test fixtures, and CI |
-| [Contributing](Contributing.md) | Contribution workflow, PR checklist, and conventions |
-| [FAQ](FAQ.md) | Common questions and troubleshooting |
+| [Getting Started](https://github.com/ItsChrisOfficial/perchance-bot-workshop/wiki/Getting-Started) | First-time setup, prerequisites, and onboarding |
+| [Repository Structure](https://github.com/ItsChrisOfficial/perchance-bot-workshop/wiki/Repository-Structure) | Directory map and workspace descriptions |
+| [Bot Lifecycle](https://github.com/ItsChrisOfficial/perchance-bot-workshop/wiki/Bot-Lifecycle) | Templates → in-progress → completed workflow |
+| [Perchance Export Format](https://github.com/ItsChrisOfficial/perchance-bot-workshop/wiki/Perchance-Export-Format) | Export envelope, canonical tables, and data contracts |
+| [Custom Code Guide](https://github.com/ItsChrisOfficial/perchance-bot-workshop/wiki/Custom-Code-Guide) | Writing and serializing `customCode` safely |
+| [Validation and Testing](https://github.com/ItsChrisOfficial/perchance-bot-workshop/wiki/Validation-and-Testing) | Validator scripts, test fixtures, and CI |
+| [Contributing](https://github.com/ItsChrisOfficial/perchance-bot-workshop/wiki/Contributing) | Contribution workflow, PR checklist, and conventions |
+| [FAQ](https://github.com/ItsChrisOfficial/perchance-bot-workshop/wiki/FAQ) | Common questions and troubleshooting |
 
 ## Core Workflow at a Glance
 
